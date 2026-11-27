@@ -1,34 +1,33 @@
-
-
 body {
-    margin: 0;
-	height: 400px;
-    display: flex;
-    justify-content: center;
-    align-items: center;    
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #ffffff;
 }
 
 .menu {
   display: flex;
-  gap: 6px;
-  transform: rotate(-5deg);
+  gap: 8px;
 }
 
 .menu__link {
   position: relative;
   z-index: 1;
   display: inline-block;
-  padding: 16px 22px;
+  padding: 18px 26px;
   border: 1px solid #0000ff;
   background-color: #ffffff;
   color: #0000ff;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 16px;
   text-decoration: none;
+  transform: skewX(-10deg);
   transition: transform 0.25s ease;
 }
 
 .menu__link:hover {
   z-index: 2;
-  transform: scale(1.15);
+  transform: skewX(-10deg) scale(1.2);
 }
