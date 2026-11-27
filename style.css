@@ -6,6 +6,6 @@ div{
 }
 
 div:hover{
-	transform-origin: right top;
-	transform: scale(1.5);
+	transform-origin: right bottom;
+	transform: skew(30deg);
 }
