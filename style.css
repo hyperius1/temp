@@ -1,11 +1,11 @@
 div{
 	height: 50px;
 	width: 50px;
-	border: 2px solid red;
+	border: 1px solid red;
 	transition: transform 1s linear;
 }
 
 div:hover{
 	transform-origin: right top;
-	transform: rotate(-30deg);
+	transform: scale(1.5);
 }
