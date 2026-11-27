@@ -6,5 +6,6 @@ div{
 }
 
 div:hover{
-	transform: translate(-30px, -30px);
+	transform-origin: bottom right;
+	transform: rotate(30deg	);
 }
