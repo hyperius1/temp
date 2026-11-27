@@ -1,16 +1,6 @@
-main {
-	margin: 2em auto;
-}
-
-h1 {
-	font-size: 2em;
-}
-
 div {
-	font-size: 1em;
-	margin-bottom: 2em;
-}
-
-p {
-	font-size: 1.25em;
+	width: 50vw;
+	height: 50vh;
+	margin-top: 30vh;
+	border: 1px solid red;
 }
