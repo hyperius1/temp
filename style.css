@@ -1,11 +1,44 @@
-div{
-	height: 50px;
-	width: 50px;
-	border: 1px solid red;
-	transition: transform 1s linear;
+@keyframes coloring{
+	from {
+		background-color: white;
+	}
+	to {
+		background-color: red;
+	}
 }
+@keyframes move{
+	0% {
+		transform: rotate(0deg) translateX(200px) rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg) translateX(200px) rotate(-360deg);
+	}
 
-div:hover{
-	transform-origin: right top;
-	transform: skew(30deg);
+}
+body {
+    margin: 0;
+	height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+#square{ 
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	border: 1px solid red;
+	position: absolute;
+	top: calc(50% - 20px);
+    left: calc(50% - 20px);
+	animation: coloring 4s infinite alternate, move 8s linear infinite;
+
+}
+#square2{
+	width: 200px;
+	height: 200px;
+	border-radius: 50%;
+	border: 1px solid red;
+	position: relative;
+
+
 }
