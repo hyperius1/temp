@@ -1,3 +1,5 @@
 .child {
-	flex: 0.5 2;
+	flex-grow: 1 ;  
+  flex-shrink: 2 ;
+  flex-basis:  200px;
 }
