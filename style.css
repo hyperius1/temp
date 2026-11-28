@@ -1,19 +1,17 @@
-.parent {
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-between;
-	flex-wrap: wrap;
-	width: 640px;
-	border: 1px solid red;
+#parent {
+	display: grid;
+	justify-content: start;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
 }
-.child {  
+#parent > div {
+	grid-gap: 10px;
+	padding: 10px;
 	box-sizing: border-box;
-	width: calc(100% / 4   - 30px * 3 / 4 );
-	height: 100px;
-  margin-right: 30px;
-	margin-bottom: 30px;
-	border: 1px solid green;
-}
-.child:nth-child(4n) {
-	margin-right: 0;
+	border: 1px solid #696989;
 }
