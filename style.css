@@ -1,9 +1,9 @@
 #parent {
 	display: grid;
-  justify-items: start;
+  justify-items: center;
   justify-content: end;
 	align-content: center;
-	grid-template-columns: 100px 100px 100px;
+	grid-template-columns: 100px 100px;
 	grid-gap: 10px;
 	padding: 10px;
 	border: 2px solid #696989;
