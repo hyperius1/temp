@@ -1,6 +1,6 @@
 #parent {
 	display: grid;
-  align-items: center;
+  align-items: end;
   justify-content: end;
 	align-content: center;
 	grid-template-columns: 100px 100px 100px;
