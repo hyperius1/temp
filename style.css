@@ -1,5 +1,6 @@
 #parent {
 	display: grid;
+  justify-content: start;
 	align-content: center;
 	grid-template-columns: 100px 100px;
 	grid-gap: 10px;
