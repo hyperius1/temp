@@ -14,9 +14,6 @@
 	box-sizing: border-box;
 	border: 1px solid #696989;
 }
-#elem4 {
-	align-self: end;
-}
-#elem5 {
-	align-self: start;
+#elem1 {
+	place-self: center start;
 }
