@@ -14,6 +14,6 @@
 	box-sizing: border-box;
 	border: 1px solid #696989;
 }
-#elem1 {
-	place-self: center start;
+#elem3 {
+	place-self: center end;
 }
