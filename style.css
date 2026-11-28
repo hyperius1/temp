@@ -8,8 +8,12 @@
 }
 .child {  
 	box-sizing: border-box;
-	width: calc(100% / 3   - 3% * 2 / 3);
+	width: calc(100% / 4   - 0.5% * 3 / 4);
 	height: 100px;
-  gap: 3%;
+  margin-right: 0.5%;
+	margin-bottom: 0.5%;
 	border: 1px solid green;
+}
+.child:nth-child(4n) {
+	margin-right: 0;
 }
