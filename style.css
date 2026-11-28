@@ -1,10 +1,7 @@
 #parent {
 	display: grid;
-  justify-items: start;
-  align-items: center;
-  justify-content: start;
-	align-content: center;
-	grid-template-columns: 100px 100px 100px;
+	place-items: center start;
+	grid-template-columns: 100px 100px;
 	grid-gap: 10px;
 	padding: 10px;
 	border: 2px solid #696989;
