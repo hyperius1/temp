@@ -1,40 +1,33 @@
-#parent {
+.parent {
 	display: flex;
-	width: 90%;
+	flex-wrap: wrap;
+	width: 95%;
 	margin: 50px auto;
 }
-
-#child1,
-#child2 {
+.child {
 	box-sizing: border-box;
+	height: 100px;
 	padding: 20px;
 	border: 1px solid green;
 }
 
-@media (max-width: 500px) {
-	#parent {
-		flex-direction: column;
-	}
-
-	#child1,
-	#child2 {
-		margin-bottom: 10px;
+@media (max-width: 400px) {
+	.child {
+		width: 100%;
 	}
 }
-
-@media (min-width: 500px) {
-	#parent {
-		justify-content: space-between;
+@media (min-width: 400px) and (max-width: 700px) {
+	.child {
+		width: calc(100%/2);
 	}
-
-	#child1 {
-		width: 19%;
+}
+@media (min-width: 700px) and (max-width: 1000px) {
+	.child {
+		width: calc(100%/3);
 	}
-
-	#child2 {
-		width: 60%;
-	}
-	#child3 {
-		width: 19%;
+}
+@media (min-width: 1000px) {
+	.child {
+		width: calc(100%/4);
 	}
 }
