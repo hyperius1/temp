@@ -1,12 +1,12 @@
-#parent {
-	display: grid;
-	grid: 1fr 1fr 2fr 3fr / 0.5fr 1fr 1fr;
-	border: 2px solid #696989;
-	padding: 10px;
-	width: 600px;
-	height: 600px;
+@media (max-width: 800px) {
+	p {
+		font-size: 20px;
+	}
 }
-#parent > div {
-	padding: 10px;
-	border: 1px solid #696989;
+@media (min-width: 800px){
+	p {
+		font-size: 30px;
+	}
 }
+
+	
