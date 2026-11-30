@@ -1,43 +1,39 @@
-.parent {
-	display: flex;
-	flex-wrap: wrap;
-	width: 95%;
-	margin: 50px auto;
-}
-.child {
-	box-sizing: border-box;
-	height: 100px;
-	padding: 20px;
-	margin-bottom: 0.75%;
-	border: 1px solid green;
+html {
+	font-size: 16px;
 }
 
-@media (max-width: 400px) {
-	.child {
-		width: 100%;
+@media (max-width: 300px) {
+	h1 {
+		font-size: 2rem;
+	}
+	h2 {
+		font-size: 1.5rem;
+	}
+	p {
+		font-size: 1rem;
 	}
 }
-@media (min-width: 400px) and (max-width: 700px) {
-	.child {
-		width: calc(100% / 2 - 20px * 1 / 2);
+
+@media (min-width: 300px) and (max-width: 900px) {
+	h1 {
+		font-size: 2.25rem;
 	}
-	.child:not(:nth-child(2n)) {
-		margin-right: 20px;
+	h2 {
+		font-size: 1.6875rem;
 	}
-}
-@media (min-width: 700px) and (max-width: 1000px) {
-	.child {
-		width: calc(100% / 4 - 20px * 3 / 4);
-	}
-	.child:not(:nth-child(4n)) {
-		margin-right: 20px;
+	p {
+		font-size: 1.125rem;
 	}
 }
-@media (min-width: 1000px) {
-	.child {
-		width: calc(100% / 8 - 20px * 7 / 8);
+
+@media (min-width: 900px) {
+	h1 {
+		font-size: 2.5rem;
 	}
-	.child:not(:nth-child(8n)) {
-		margin-right: 20px;
+	h2 {
+		font-size: 1.875rem;
+	}
+	p {
+		font-size: 1.25rem;
 	}
 }
