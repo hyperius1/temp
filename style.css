@@ -1,10 +1,10 @@
 #parent {
 	display: grid;
-	grid: 1fr 1fr / 1fr 1fr;
+	grid: 1fr 1fr 2fr 3fr / 0.5fr 1fr 1fr;
 	border: 2px solid #696989;
 	padding: 10px;
 	width: 600px;
-	height: 270px;
+	height: 600px;
 }
 #parent > div {
 	padding: 10px;
